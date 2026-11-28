@@ -1,0 +1,10 @@
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.exe.config
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.exe
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.pdb
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.csproj.AssemblyReference.cache
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.FrmClubRegistration.resources
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.FrmUpdateMember.resources
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.csproj.GenerateResource.cache
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.csproj.CoreCompileInputs.cache
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.exe
+C:\Users\enriquez.287395\Downloads\Enriquez_Rafael_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.pdb
